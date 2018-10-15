@@ -1,0 +1,19 @@
+@startuml
+
+actor User [
+User/Admin
+]
+
+node Server {
+  artifact "backend"
+  artifact "server-frontend"
+}
+
+node Client {
+  artifact "client"
+}
+
+Client --> Server
+User --> Server
+User --> Client
+@enduml

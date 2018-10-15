@@ -1,0 +1,20 @@
+@startuml
+
+actor User [
+  User/Admin
+]
+
+node Synology {
+  artifact "backend"
+  artifact "server-frontend"
+  artifact "synology"
+}
+
+node Client {
+  artifact "client"
+}
+
+User --> Synology
+User --> Client
+Client --> Synology
+@enduml
