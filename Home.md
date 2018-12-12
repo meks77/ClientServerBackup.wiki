@@ -20,7 +20,7 @@ Then I header about "Active Backup" from Synology. I wanted to use it immediatly
 Screenshot of a the admin web-ui:
 ![Admin Web-UI Screenshot](home/admin-ui-screenshot.png)
 
-## What's currently missing(not all we be available in the first release):
+## What's currently missing(not everything will be available in the first release):
 * authentication of the clients
 * automatic recovery
 * error reporting
