@@ -23,11 +23,7 @@ Screenshot of a the admin web-ui:
 ## What's currently missing(not everything will be available in the first release):
 * authentication of the clients
 * automatic recovery
-* error reporting
 * automated system tests
 * Synology Package
-* client download link with an installer
-* Configuration for client and admin web-ui
-* web-ui running on Synology Nas
 
 
