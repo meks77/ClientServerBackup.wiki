@@ -59,8 +59,11 @@ Put the executable to ...
 Create a shell script which is similar to
 ```bash
 #!/bin/bash
-java -Dapplication.root.dir=/var/services/homes/mhager/clientServerBackup -jar server-0.0.1x-SNAPSHOT.jar
+java -Djava.io.tmp=/var/services/clientServerBackup/tmp -Dapplication.root.dir=/var/services/clientServerBackup -jar server-0.0.1x-SNAPSHOT.jar
 ```
+
+The temporary directory must be set on the nas, because the default temporary directory is very small. Uploaded files are put first to the temporary directory, but if it is to small, an exception occurs. 
+
 Create a directory, which is not accessible via cfs or nfs. It is more safe if the backup is not available to the clients via the file system.
 
 * Open the Control Panel
